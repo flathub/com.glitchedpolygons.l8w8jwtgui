@@ -24,8 +24,6 @@ modules:
       - /lib/pkgconfig
       - '*.a'
     sources:
-      - type: git
-        url: https://codeberg.org/GlitchedPolygons/l8w8jwtgui.git
-        tag: 1.0.6
-        commit: 5fe82a2353603c18a67dad29ab38e97497dcbe09
-        disable-lfs: true
+      - type: archive
+        url: https://api-files.glitchedpolygons.com/api/v1/files/l8w8jwtgui-1.0.6-src.zip
+        sha256: 6ccf65445735958ff1de7d7e57cf25b0abdb376f59f31f0aee879b6dea3a009c
