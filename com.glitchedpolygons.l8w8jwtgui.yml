@@ -25,5 +25,6 @@ modules:
       - '*.a'
     sources:
       - type: archive
+        strip-components: 0
         url: https://api-files.glitchedpolygons.com/api/v1/files/l8w8jwtgui-1.0.6-src.zip
         sha256: 6ccf65445735958ff1de7d7e57cf25b0abdb376f59f31f0aee879b6dea3a009c
