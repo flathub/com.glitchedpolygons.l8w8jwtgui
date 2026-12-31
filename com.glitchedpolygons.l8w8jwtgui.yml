@@ -26,6 +26,6 @@ modules:
     sources:
       - type: git
         url: https://codeberg.org/GlitchedPolygons/l8w8jwtgui.git
-        tag: 1.0.5
-        commit: f669ffc6bfdb544585b0704d79a616822d9c77b3
+        tag: 1.0.6
+        commit: 5fe82a2353603c18a67dad29ab38e97497dcbe09
         disable-lfs: true
